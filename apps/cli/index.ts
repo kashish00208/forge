@@ -1,7 +1,7 @@
 import { program } from "commander";
-import { registerConfigCommand } from "./commands/config";
-import { registerInitCommand } from "./commands/init";
-import { registerRunCommand } from "./commands/run";
+import { registerConfigCommand } from "../cli/commands/config";
+import { registerInitCommand } from "../cli/commands/init";
+import { registerRunCommand } from "../cli/commands/run";
 
 program
   .name("forge")
