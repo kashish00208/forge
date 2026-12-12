@@ -2,7 +2,7 @@ import { program } from "commander";
 import figlet from "figlet";
 import chalk from "chalk";
 
-import { registerConfigCommand } from "../cli/commands/config.ts";
+import { registerConfigCommand } from "./commands/config.js";
 import { registerInitCommand } from "../cli/commands/init.ts";
 import { registerRunCommand } from "../cli/commands/run.ts";
 
