@@ -2,9 +2,10 @@ import { program } from "commander";
 import figlet from "figlet";
 import chalk from "chalk";
 
-import { registerConfigCommand } from "./commands/config.js";
+import { registerConfigCommand } from "../cli/commands/config.ts";
 import { registerInitCommand } from "../cli/commands/init.ts";
 import { registerRunCommand } from "../cli/commands/run.ts";
+import { startInput } from "./ui/input.ts";
 
 console.log(
   chalk.cyan(
@@ -16,7 +17,6 @@ console.log(
 );
 
 console.log(chalk.gray("       AI CODING AGENT\n"));
-
 program
   .name("forge")
   .description("An autonomous AI coding agent for your terminal.")
@@ -25,5 +25,8 @@ program
 registerRunCommand(program);
 registerInitCommand(program);
 registerConfigCommand(program);
+startInput(async (input: string) => {
+  console.log(chalk.blue("You: ", input));
+});
 
 program.parse();

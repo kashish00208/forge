@@ -1,7 +1,9 @@
 import readline from "node:readline";
 import chalk from "chalk";
 
-export function startInput(onSubmit: (input: string) => Promise<void>) {
+export function startInput(
+  onSubmit: (input: string) => Promise<void>
+): void {
   const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout,
@@ -34,6 +36,5 @@ export function startInput(onSubmit: (input: string) => Promise<void>) {
 
   rl.on("close", () => {
     console.log(chalk.gray("\nGoodbye!"));
-    process.exit(0);
   });
 }
