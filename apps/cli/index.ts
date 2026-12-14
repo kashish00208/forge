@@ -2,10 +2,10 @@ import { program } from "commander";
 import figlet from "figlet";
 import chalk from "chalk";
 
-import { registerConfigCommand } from "../cli/commands/config.ts";
-import { registerInitCommand } from "../cli/commands/init.ts";
-import { registerRunCommand } from "../cli/commands/run.ts";
-import { startInput } from "./ui/input.ts";
+import { registerConfigCommand } from "./commands.ts"
+import { registerInitCommand } from "./commands.ts"
+import { registerRunCommand } from "./commands.ts"
+import { startInput } from "./input.ts";
 
 console.log(
   chalk.cyan(
